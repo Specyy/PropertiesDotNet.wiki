@@ -18,6 +18,12 @@ Furthermore, PropertiesDotNet empowers developers with the ability to serialize 
 * [Document object model]()
 * [Serialization]()
 
+## Samples
+* [Custom IPropertiesReader]()
+* [Custom IPropertiesWriter]()
+* [Custom PropertiesDocument]()
+* [Custom object serializers]()
+
 ## Implementation primer
 * [How documents are parsed at the lowest-level]()
 * [How documents are transformed into .NET objects]()
